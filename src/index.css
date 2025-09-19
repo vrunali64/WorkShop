@@ -1,0 +1,380 @@
+.footer {
+  background: linear-gradient(135deg, #7e9dd4, #8ea8eb);
+  border-top: 4px solid #00b894;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  color: #000605;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-link {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #00b894;
+  text-decoration: underline;
+}
+
+.social-btn {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin: 0 6px;
+  line-height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  color: #ddd;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background-color: #00b894;
+  color: #fff;
+  border-color: #00b894;
+}
+
+.footer-bottom {
+  background-color: rgba(0, 0, 0, 0.2);
+  font-size: 0.9rem;
+}
+
+/* page not found css */
+
+.pnf {
+  display: flex;
+  min-height: 65vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.pnf-title h1 {
+  font-size: 100px;
+  font-weight: 700;
+}
+.pnf-title h2 {
+  font-size: 40px;
+  font-weight: 500;
+}
+.btnLink {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border: 1px solid #000;
+  background-color: black;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  margin-top: 20px;
+}
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f4f7fa;
+  color: #333;
+}
+
+/* About Page Section */
+.about-page {
+  padding: 40px;
+}
+
+.about-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  color: white;
+  margin-bottom: 50px;
+}
+
+.about-img-container {
+  width: 50%;
+}
+
+.about-img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+  width: 45%;
+}
+
+.about-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.about-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.btn-learn-more {
+  background-color: #fff;
+  color: #2575fc;
+  padding: 10px 20px;
+  border: none;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-learn-more:hover {
+  background-color: #2575fc;
+  color: white;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Cards for Mission, Vision, Values */
+.about-mission-vision-values {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.about-card {
+  background-color: #fff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #2575fc;
+}
+
+.card-description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.5;
+}
+/* Register Page Styles */
+
+/* Body Styling with Pastel Light Blue Background */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #e0f7fa; /* Light Blue Pastel Background */
+  margin: 0;
+  padding: 0;
+  color: #333333; /* Default text color */
+}
+
+/* Main Container */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e0f7fa; /* Light Blue Pastel Background */
+}
+
+/* Register Form Styling */
+.register-form-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Form Heading */
+.form-heading {
+  text-align: center;
+  font-size: 24px;
+  color: #333333;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Form Group Styling */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #aee0f4; /* Light blue border on focus */
+}
+
+/* Error Message Styling */
+.error-message {
+  color: #ff4d4d;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Register Button Styling */
+.form-btn-container {
+  text-align: center;
+}
+
+.btn-register {
+  width: 100%;
+  padding: 12px;
+  background-color: #aee0f4; /* Light blue button */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-register:hover {
+  background-color: #7ac7e0; /* Slightly darker blue on hover */
+}
+
+/* Login Link Styling */
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+/* Global Styles for Products */
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.card-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.card-img-top {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  object-fit: cover;
+}
+
+.btn {
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: 14px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive layout */
+@media (max-width: 767px) {
+  .card {
+    margin-bottom: 20px;
+  }
+}
+/* Styles for error message */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-btn-container {
+  margin-top: 20px;
+}
+
+.btn-register {
+  background-color: #3498db;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
